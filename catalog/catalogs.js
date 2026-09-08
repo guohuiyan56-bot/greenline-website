@@ -211,5 +211,14 @@ window.CATALOGS = [
     "pages": 12,
     "cover_cn": "./aus-switch/cover_cn.jpg",
     "cover_en": "./aus-switch/cover_en.jpg"
+  },
+{
+    "folder": "tv-table-console",
+    "category": "furniture",
+    "title_cn": "电视柜·茶几·玄关桌目录册",
+    "title_en": "TV TABLE · TEA TABLE · CONSOLE",
+    "pages": 86,
+    "cover_cn": "./tv-table-console/cover_cn.jpg",
+    "cover_en": "./tv-table-console/cover_en.jpg"
   }
 ];
