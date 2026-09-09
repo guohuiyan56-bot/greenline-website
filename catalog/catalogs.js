@@ -220,5 +220,14 @@ window.CATALOGS = [
     "pages": 86,
     "cover_cn": "./tv-table-console/cover_cn.jpg",
     "cover_en": "./tv-table-console/cover_en.jpg"
+  },
+{
+    "folder": "solar-street-light",
+    "category": "outdoor",
+    "title_cn": "太阳能路灯目录册",
+    "title_en": "SOLAR STREET LIGHT CATALOGUE",
+    "pages": 32,
+    "cover_cn": "./solar-street-light/cover_cn.jpg",
+    "cover_en": "./solar-street-light/cover_en.jpg"
   }
 ];
