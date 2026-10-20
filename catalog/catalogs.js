@@ -69,24 +69,6 @@ window.CATALOGS = [
     "cover_en": "./tewei-bathroom-cabinet/cover_en.jpg"
   },
 {
-    "folder": "benrun-sanitaryware",
-    "category": "bathroom",
-    "title_cn": "本润卫浴 浴室柜图册 2026",
-    "title_en": "BENRUN SANITARYWARE CATALOG 2026",
-    "pages": 256,
-    "cover_cn": "./benrun-sanitaryware/cover_cn.jpg",
-    "cover_en": "./benrun-sanitaryware/cover_en.jpg"
-  },
-{
-    "folder": "toilet",
-    "category": "bathroom",
-    "title_cn": "马桶目录册",
-    "title_en": "TOILET CATALOGUE",
-    "pages": 76,
-    "cover_cn": "./toilet/cover_cn.jpg",
-    "cover_en": "./toilet/cover_en.jpg"
-  },
-{
     "folder": "furui-windows",
     "category": "door",
     "title_cn": "富瑞斯门窗",
