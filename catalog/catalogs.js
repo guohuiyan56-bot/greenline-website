@@ -1,200 +1,197 @@
-window.CATALOG_CATS = {
-  "bathroom": {
-    "cn": "卫浴",
-    "en": "Bathroom"
-  },
-  "door": {
-    "cn": "门窗",
-    "en": "Doors & Windows"
-  },
-  "chair": {
-    "cn": "座椅",
-    "en": "Chairs"
-  },
-  "hotel": {
-    "cn": "酒店用品",
-    "en": "Hotel Supplies"
-  },
-  "shelf": {
-    "cn": "货架展示",
-    "en": "Shelving & Display"
-  },
-  "decor": {
-    "cn": "墙饰建材",
-    "en": "Wall Decor & Building"
-  },
-  "furniture": {
-    "cn": "家具",
-    "en": "Furniture"
-  },
-  "outdoor": {
-    "cn": "厨具户外",
-    "en": "Kitchen & Outdoor"
-  },
-  "textile": {
-    "cn": "家纺",
-    "en": "Home Textile"
-  },
-  "hardware": {
-    "cn": "五金电气",
-    "en": "Hardware & Electrical"
-  }
-};
-window.CATALOGS = [
-{
-    "folder": "bathroom-products",
-    "category": "bathroom",
-    "title_cn": "卫浴产品图册",
-    "title_en": "BATHROOM PRODUCTS CATALOGUE",
-    "pages": 78,
-    "cover_cn": "./bathroom-products/cover_cn.jpg",
-    "cover_en": "./bathroom-products/cover_en.jpg"
-  },
-{
-    "folder": "sink-basin",
-    "category": "bathroom",
-    "title_cn": "厨房水槽图册",
-    "title_en": "KITCHEN SINK CATALOGUE",
-    "pages": 16,
-    "cover_cn": "./sink-basin/cover_cn.jpg",
-    "cover_en": "./sink-basin/cover_en.jpg"
-  },
-{
-    "folder": "tewei-bathroom-cabinet",
-    "category": "bathroom",
-    "title_cn": "GREENLINE 功能浴室柜图册 2026",
-    "title_en": "GREENLINE BATHROOM CABINET CATALOG 2026",
-    "pages": 126,
-    "cover_cn": "./tewei-bathroom-cabinet/cover_cn.jpg",
-    "cover_en": "./tewei-bathroom-cabinet/cover_en.jpg"
-  },
-{
-    "folder": "furui-windows",
-    "category": "door",
-    "title_cn": "富瑞斯门窗",
-    "title_en": "FURUISI DOORS & WINDOWS",
-    "pages": 24,
-    "cover_cn": "./furui-windows/cover_cn.jpg",
-    "cover_en": "./furui-windows/cover_en.jpg"
-  },
-{
-    "folder": "junli-door",
-    "category": "door",
-    "title_cn": "GREENLINE 门业电子画册 2026",
-    "title_en": "GREENLINE DOOR CATALOGUE 2026",
-    "pages": 94,
-    "cover_cn": "./junli-door/cover_cn.jpg",
-    "cover_en": "./junli-door/cover_en.jpg"
-  },
-{
-    "folder": "gate",
-    "category": "door",
-    "title_cn": "GATE 大门目录册",
-    "title_en": "GATE CATALOG",
-    "pages": 80,
-    "cover_cn": "./gate/cover_cn.jpg",
-    "cover_en": "./gate/cover_en.jpg"
-  },
-{
-    "folder": "hotel-textile",
-    "category": "hotel",
-    "title_cn": "酒店纺织品目录册 2025",
-    "title_en": "HOTEL TEXTILE CATALOGUE 2025",
-    "pages": 44,
-    "cover_cn": "./hotel-textile/cover_cn.jpg",
-    "cover_en": "./hotel-textile/cover_en.jpg"
-  },
-{
-    "folder": "weiding-2022-hotel",
-    "category": "hotel",
-    "title_cn": "GREENLINE 酒店其它系列画册 2022",
-    "title_en": "GREENLINE HOTEL SERIES 2022",
-    "pages": 176,
-    "cover_cn": "./weiding-2022-hotel/cover_cn.jpg",
-    "cover_en": "./weiding-2022-hotel/cover_en.jpg"
-  },
-{
-    "folder": "weiding-towel",
-    "category": "textile",
-    "title_cn": "GREENLINE 全棉餐巾目录册",
-    "title_en": "GREENLINE COTTON TOWEL CATALOG",
-    "pages": 47,
-    "cover_cn": "./weiding-towel/cover_cn.jpg",
-    "cover_en": "./weiding-towel/cover_en.jpg"
-  },
-
-
-
-{
-    "folder": "landscape-rdf",
-    "category": "decor",
-    "title_cn": "景观花艺图册 RDF",
-    "title_en": "LANDSCAPE & FLORAL CATALOG RDF",
-    "pages": 55,
-    "cover_cn": "./landscape-rdf/cover_cn.jpg",
-    "cover_en": "./landscape-rdf/cover_en.jpg"
-  },
-{
-    "folder": "wall-panel-zejing",
-    "category": "decor",
-    "title_cn": "GREENLINE 3D 墙板目录册 泽景",
-    "title_en": "GREENLINE 3D WALL PANEL CATALOG ZEJING",
-    "pages": 26,
-    "cover_cn": "./wall-panel-zejing/cover_cn.jpg",
-    "cover_en": "./wall-panel-zejing/cover_en.jpg"
-  },
-{
-    "folder": "table-chair",
-    "category": "furniture",
-    "title_cn": "餐桌椅目录册",
-    "title_en": "TABLE & CHAIR CATALOGUE",
-    "pages": 70,
-    "cover_cn": "./table-chair/cover_cn.jpg",
-    "cover_en": "./table-chair/cover_en.jpg"
-  },
-{
-    "folder": "new-docx",
-    "category": "decor",
-    "title_cn": "地砖图册",
-    "title_en": "FLOOR TILE CATALOG",
-    "pages": 140,
-    "cover_cn": "./new-docx/cover_cn.jpg",
-    "cover_en": "./new-docx/cover_en.jpg"
-  },
-{
-    "folder": "bbq-grill",
-    "category": "outdoor",
-    "title_cn": "GREENLINE BBQ 户外厨房目录册",
-    "title_en": "GREENLINE BBQ & OUTDOOR KITCHEN CATALOG",
-    "pages": 38,
-    "cover_cn": "./bbq-grill/cover_cn.jpg",
-    "cover_en": "./bbq-grill/cover_en.jpg"
-  },
-{
-    "folder": "aus-switch",
-    "category": "hardware",
-    "title_cn": "澳标开关目录册",
-    "title_en": "AUSTRALIAN STANDARD SWITCH",
-    "pages": 12,
-    "cover_cn": "./aus-switch/cover_cn.jpg",
-    "cover_en": "./aus-switch/cover_en.jpg"
-  },
-{
-    "folder": "tv-table-console",
-    "category": "furniture",
-    "title_cn": "电视柜·茶几·玄关桌目录册",
-    "title_en": "TV TABLE · TEA TABLE · CONSOLE",
-    "pages": 86,
-    "cover_cn": "./tv-table-console/cover_cn.jpg",
-    "cover_en": "./tv-table-console/cover_en.jpg"
-  },
-{
-    "folder": "solar-street-light",
-    "category": "outdoor",
-    "title_cn": "太阳能路灯目录册",
-    "title_en": "SOLAR STREET LIGHT CATALOGUE",
-    "pages": 32,
-    "cover_cn": "./solar-street-light/cover_cn.jpg",
-    "cover_en": "./solar-street-light/cover_en.jpg"
-  }
-];
+window.CATALOG_CATS = {
+  "bathroom": {
+    "cn": "卫浴",
+    "en": "Bathroom"
+  },
+  "door": {
+    "cn": "门窗",
+    "en": "Doors & Windows"
+  },
+  "chair": {
+    "cn": "座椅",
+    "en": "Chairs"
+  },
+  "hotel": {
+    "cn": "酒店用品",
+    "en": "Hotel Supplies"
+  },
+  "shelf": {
+    "cn": "货架展示",
+    "en": "Shelving & Display"
+  },
+  "decor": {
+    "cn": "墙饰建材",
+    "en": "Wall Decor & Building"
+  },
+  "furniture": {
+    "cn": "家具",
+    "en": "Furniture"
+  },
+  "outdoor": {
+    "cn": "厨具户外",
+    "en": "Kitchen & Outdoor"
+  },
+  "textile": {
+    "cn": "家纺",
+    "en": "Home Textile"
+  },
+  "hardware": {
+    "cn": "五金电气",
+    "en": "Hardware & Electrical"
+  }
+};
+window.CATALOGS = [
+{
+    "folder": "bathroom-products",
+    "category": "bathroom",
+    "title_cn": "卫浴产品图册",
+    "title_en": "BATHROOM PRODUCTS CATALOGUE",
+    "pages": 78,
+    "cover_cn": "./bathroom-products/cover_cn.jpg",
+    "cover_en": "./bathroom-products/cover_en.jpg"
+  },
+{
+    "folder": "sink-basin",
+    "category": "bathroom",
+    "title_cn": "厨房水槽图册",
+    "title_en": "KITCHEN SINK CATALOGUE",
+    "pages": 16,
+    "cover_cn": "./sink-basin/cover_cn.jpg",
+    "cover_en": "./sink-basin/cover_en.jpg"
+  },
+{
+    "folder": "tewei-bathroom-cabinet",
+    "category": "bathroom",
+    "title_cn": "GREENLINE 功能浴室柜图册 2026",
+    "title_en": "GREENLINE BATHROOM CABINET CATALOG 2026",
+    "pages": 126,
+    "cover_cn": "./tewei-bathroom-cabinet/cover_cn.jpg",
+    "cover_en": "./tewei-bathroom-cabinet/cover_en.jpg"
+  },
+{
+    "folder": "furui-windows",
+    "category": "door",
+    "title_cn": "GREENLINE 门窗产品图册",
+    "title_en": "GREENLINE DOORS & WINDOWS CATALOGUE",
+    "pages": 24,
+    "cover_cn": "./furui-windows/cover_cn.jpg",
+    "cover_en": "./furui-windows/cover_en.jpg"
+  },
+{
+    "folder": "junli-door",
+    "category": "door",
+    "title_cn": "GREENLINE 门业电子画册 2026",
+    "title_en": "GREENLINE DOOR CATALOGUE 2026",
+    "pages": 94,
+    "cover_cn": "./junli-door/cover_cn.jpg",
+    "cover_en": "./junli-door/cover_en.jpg"
+  },
+{
+    "folder": "gate",
+    "category": "door",
+    "title_cn": "GATE 大门目录册",
+    "title_en": "GATE CATALOG",
+    "pages": 80,
+    "cover_cn": "./gate/cover_cn.jpg",
+    "cover_en": "./gate/cover_en.jpg"
+  },
+{
+    "folder": "hotel-textile",
+    "category": "hotel",
+    "title_cn": "酒店纺织品目录册 2025",
+    "title_en": "HOTEL TEXTILE CATALOGUE 2025",
+    "pages": 44,
+    "cover_cn": "./hotel-textile/cover_cn.jpg",
+    "cover_en": "./hotel-textile/cover_en.jpg"
+  },
+{
+    "folder": "weiding-2022-hotel",
+    "category": "hotel",
+    "title_cn": "GREENLINE 酒店其它系列画册 2022",
+    "title_en": "GREENLINE HOTEL SERIES 2022",
+    "pages": 176,
+    "cover_cn": "./weiding-2022-hotel/cover_cn.jpg",
+    "cover_en": "./weiding-2022-hotel/cover_en.jpg"
+  },
+{
+    "folder": "weiding-towel",
+    "category": "textile",
+    "title_cn": "GREENLINE 全棉餐巾目录册",
+    "title_en": "GREENLINE COTTON TOWEL CATALOG",
+    "pages": 47,
+    "cover_cn": "./weiding-towel/cover_cn.jpg",
+    "cover_en": "./weiding-towel/cover_en.jpg"
+  },
+{
+    "folder": "landscape-rdf",
+    "category": "decor",
+    "title_cn": "景观花艺图册 RDF",
+    "title_en": "LANDSCAPE & FLORAL CATALOG RDF",
+    "pages": 55,
+    "cover_cn": "./landscape-rdf/cover_cn.jpg",
+    "cover_en": "./landscape-rdf/cover_en.jpg"
+  },
+{
+    "folder": "wall-panel-zejing",
+    "category": "decor",
+    "title_cn": "GREENLINE 3D 墙板目录册 泽景",
+    "title_en": "GREENLINE 3D WALL PANEL CATALOG ZEJING",
+    "pages": 26,
+    "cover_cn": "./wall-panel-zejing/cover_cn.jpg",
+    "cover_en": "./wall-panel-zejing/cover_en.jpg"
+  },
+{
+    "folder": "table-chair",
+    "category": "furniture",
+    "title_cn": "餐桌椅目录册",
+    "title_en": "TABLE & CHAIR CATALOGUE",
+    "pages": 70,
+    "cover_cn": "./table-chair/cover_cn.jpg",
+    "cover_en": "./table-chair/cover_en.jpg"
+  },
+{
+    "folder": "new-docx",
+    "category": "decor",
+    "title_cn": "地砖图册",
+    "title_en": "FLOOR TILE CATALOG",
+    "pages": 140,
+    "cover_cn": "./new-docx/cover_cn.jpg",
+    "cover_en": "./new-docx/cover_en.jpg"
+  },
+{
+    "folder": "bbq-grill",
+    "category": "outdoor",
+    "title_cn": "GREENLINE BBQ 户外厨房目录册",
+    "title_en": "GREENLINE BBQ & OUTDOOR KITCHEN CATALOG",
+    "pages": 38,
+    "cover_cn": "./bbq-grill/cover_cn.jpg",
+    "cover_en": "./bbq-grill/cover_en.jpg"
+  },
+{
+    "folder": "aus-switch",
+    "category": "hardware",
+    "title_cn": "澳标开关目录册",
+    "title_en": "AUSTRALIAN STANDARD SWITCH",
+    "pages": 12,
+    "cover_cn": "./aus-switch/cover_cn.jpg",
+    "cover_en": "./aus-switch/cover_en.jpg"
+  },
+{
+    "folder": "tv-table-console",
+    "category": "furniture",
+    "title_cn": "电视柜·茶几·玄关桌目录册",
+    "title_en": "TV TABLE · TEA TABLE · CONSOLE",
+    "pages": 86,
+    "cover_cn": "./tv-table-console/cover_cn.jpg",
+    "cover_en": "./tv-table-console/cover_en.jpg"
+  },
+{
+    "folder": "solar-street-light",
+    "category": "outdoor",
+    "title_cn": "太阳能路灯目录册",
+    "title_en": "SOLAR STREET LIGHT CATALOGUE",
+    "pages": 32,
+    "cover_cn": "./solar-street-light/cover_cn.jpg",
+    "cover_en": "./solar-street-light/cover_en.jpg"
+  }
+];
